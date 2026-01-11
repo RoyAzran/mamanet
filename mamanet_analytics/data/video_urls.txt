@@ -1,0 +1,16 @@
+# Add YouTube video URLs here (one per line)
+# Lines starting with # are comments
+
+# === MAMANET GAME VIDEOS ===
+
+https://www.youtube.com/watch?v=RE0YPuVtmk0
+https://www.youtube.com/watch?v=UM8a5xvXDdA
+https://www.youtube.com/watch?v=AP0qDd3QEXo
+https://www.youtube.com/watch?v=VBfW9q9IrZg
+https://www.youtube.com/watch?v=viKGmRSkQUc
+https://www.youtube.com/watch?v=r3hRZAkolcs
+https://www.youtube.com/watch?v=gvNQLEtOyfs
+https://www.youtube.com/watch?v=n7zotsgs4D0
+https://www.youtube.com/watch?v=y_HbHWpSR3g
+https://www.youtube.com/watch?v=_MLhbSs2eyw
+https://www.youtube.com/watch?v=q42an9t9IRE

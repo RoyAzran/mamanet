@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Data files (ignoring large videos and clips by default)
+data/videos/
+data/frames/
+data/frames_sample/
+
+# We will ignore all clips, then specifically include the 300 you want
+data/clips/*
+
+# Environment files
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Model weights
+weights/*.pt
+weights/*.h5
+weights/*.onnx
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
